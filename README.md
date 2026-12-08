@@ -10,6 +10,10 @@ Dataset: [`Revolab/ASR-Benchmark-Public`](https://huggingface.co/datasets/Revola
 
 ## Results
 
+**Interactive leaderboard:** [huggingface.co/spaces/Revolab/revolab-benchmark-leaderboard](https://huggingface.co/spaces/Revolab/revolab-benchmark-leaderboard): per-domain breakdowns, noise levels, and every model's transcript for each clip, side by side with the audio.
+
+![Word error rate per model on Revolab/ASR-Benchmark-Public](results/public/leaderboard.svg)
+
 820 samples, language `ms`. **Lower WER is better; higher RTFx is faster.**
 
 | # | Model | WER | CER | RTFx |
@@ -40,6 +44,13 @@ Per-domain numbers, error breakdowns and rare-word WER come from the same comman
 
 ```bash
 python scripts/summarize_results.py --results-dir results/public
+```
+
+The chart is drawn from `results/public/leaderboard.csv`; after adding a model, regenerate both:
+
+```bash
+python scripts/summarize_results.py --results-dir results/public --csv results/public/leaderboard.csv
+python scripts/plot_leaderboard.py
 ```
 
 Every figure above is regenerated from the transcript manifests committed in
