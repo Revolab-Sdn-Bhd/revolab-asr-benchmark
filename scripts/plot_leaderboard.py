@@ -52,7 +52,7 @@ DISPLAY_NAMES = {
     "aisyah-1.0-pro": "Revolab Aisyah 1.0 Pro",
     "aisyah-1.0-flash": "Revolab Aisyah 1.0 Flash",
     "ilmu-asr-v4.2": "YTL ILMU ASR v4.2",
-    "scicom-tiny-malaysian-stt-transducer": "Scicom Tiny Malaysian STT Transducer",
+    "scicom-tiny-malaysian-stt-transducer": "Scicom Tiny STT",
 }
 
 ROW_H, BAR_H = 26, 16
