@@ -1,82 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="790" height="646" viewBox="0 0 790 646" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-<rect width="790" height="646" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="646" viewBox="0 0 810 646" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="810" height="646" fill="#ffffff"/>
 <text x="20" y="26" font-size="16" font-weight="600" fill="#1f2328">Word error rate on Revolab/ASR-Benchmark-Public</text>
 <text x="20" y="44" font-size="12" fill="#59636e">820 Malaysian clips · lower is better</text>
-<line x1="300.0" y1="52" x2="300.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="300.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">0%</text>
-<line x1="370.0" y1="52" x2="370.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="370.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">5%</text>
-<line x1="440.0" y1="52" x2="440.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="440.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">10%</text>
-<line x1="510.0" y1="52" x2="510.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="510.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">15%</text>
-<line x1="580.0" y1="52" x2="580.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="580.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">20%</text>
-<line x1="650.0" y1="52" x2="650.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="650.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">25%</text>
-<line x1="720.0" y1="52" x2="720.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
-<text x="720.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">30%</text>
-<text x="290" y="69" font-size="12.5" fill="#1f2328" text-anchor="end">1. scribe_v2 (ElevenLabs)</text>
-<rect x="300" y="56" width="67.1" height="16" rx="2" fill="#3b6fd4"/>
-<text x="373.1" y="69" font-size="12" fill="#1f2328">4.79%</text>
-<text x="290" y="95" font-size="12.5" fill="#1f2328" text-anchor="end">2. aisyah-1.0-pro (Revolab)</text>
-<rect x="300" y="82" width="68.5" height="16" rx="2" fill="#3b6fd4"/>
-<text x="374.5" y="95" font-size="12" fill="#1f2328">4.89%</text>
-<text x="290" y="121" font-size="12.5" fill="#1f2328" text-anchor="end">3. scribe_v3 (ElevenLabs)</text>
-<rect x="300" y="108" width="69.9" height="16" rx="2" fill="#3b6fd4"/>
-<text x="375.9" y="121" font-size="12" fill="#1f2328">4.99%</text>
-<text x="290" y="147" font-size="12.5" fill="#1f2328" text-anchor="end">4. gemini-2.5-pro</text>
-<rect x="300" y="134" width="74.2" height="16" rx="2" fill="#3b6fd4"/>
-<text x="380.2" y="147" font-size="12" fill="#1f2328">5.30%</text>
-<text x="290" y="173" font-size="12.5" fill="#1f2328" text-anchor="end">5. scribe_v3_live (ElevenLabs, streaming)</text>
-<rect x="300" y="160" width="74.6" height="16" rx="2" fill="#3b6fd4"/>
-<text x="380.6" y="173" font-size="12" fill="#1f2328">5.33%</text>
-<text x="290" y="199" font-size="12.5" fill="#1f2328" text-anchor="end">6. gemini-3.8-flash</text>
-<rect x="300" y="186" width="86.1" height="16" rx="2" fill="#3b6fd4"/>
-<text x="392.1" y="199" font-size="12" fill="#1f2328">6.15%</text>
-<text x="290" y="225" font-size="12.5" fill="#1f2328" text-anchor="end">7. gemini-3.5-transcribe</text>
-<rect x="300" y="212" width="94.2" height="16" rx="2" fill="#3b6fd4"/>
-<text x="400.2" y="225" font-size="12" fill="#1f2328">6.73%</text>
-<text x="290" y="251" font-size="12.5" fill="#1f2328" text-anchor="end">8. qwen-audio-3.0-asr-flash</text>
-<rect x="300" y="238" width="101.1" height="16" rx="2" fill="#3b6fd4"/>
-<text x="407.1" y="251" font-size="12" fill="#1f2328">7.22%</text>
-<text x="290" y="277" font-size="12.5" fill="#1f2328" text-anchor="end">9. ilmu-asr-v4.2</text>
-<rect x="300" y="264" width="108.9" height="16" rx="2" fill="#3b6fd4"/>
-<text x="414.9" y="277" font-size="12" fill="#1f2328">7.78%</text>
-<text x="290" y="303" font-size="12.5" fill="#1f2328" text-anchor="end">10. aisyah-1.0-flash (Revolab)</text>
-<rect x="300" y="290" width="111.7" height="16" rx="2" fill="#3b6fd4"/>
-<text x="417.7" y="303" font-size="12" fill="#1f2328">7.98%</text>
-<text x="290" y="329" font-size="12.5" fill="#1f2328" text-anchor="end">11. gemini-2.5-flash</text>
-<rect x="300" y="316" width="126.7" height="16" rx="2" fill="#3b6fd4"/>
-<text x="432.7" y="329" font-size="12" fill="#1f2328">9.05%</text>
-<text x="290" y="355" font-size="12.5" fill="#1f2328" text-anchor="end">12. scribe_v2_realtime (ElevenLabs, streaming)</text>
-<rect x="300" y="342" width="150.6" height="16" rx="2" fill="#3b6fd4"/>
-<text x="456.6" y="355" font-size="12" fill="#1f2328">10.76%</text>
-<text x="290" y="381" font-size="12.5" fill="#1f2328" text-anchor="end">13. transcribe-1-pro (Fish Audio)</text>
-<rect x="300" y="368" width="194.6" height="16" rx="2" fill="#3b6fd4"/>
-<text x="500.6" y="381" font-size="12" fill="#1f2328">13.90%</text>
-<text x="290" y="407" font-size="12.5" fill="#1f2328" text-anchor="end">14. universal-2 (AssemblyAI)</text>
-<rect x="300" y="394" width="208.0" height="16" rx="2" fill="#3b6fd4"/>
-<text x="514.0" y="407" font-size="12" fill="#1f2328">14.86%</text>
-<text x="290" y="433" font-size="12.5" fill="#1f2328" text-anchor="end">15. universal-3-5-pro (AssemblyAI)</text>
-<rect x="300" y="420" width="208.3" height="16" rx="2" fill="#3b6fd4"/>
-<text x="514.3" y="433" font-size="12" fill="#1f2328">14.88%</text>
-<text x="290" y="459" font-size="12.5" fill="#1f2328" text-anchor="end">16. gemini-3.6-flash</text>
-<rect x="300" y="446" width="210.1" height="16" rx="2" fill="#3b6fd4"/>
-<text x="516.1" y="459" font-size="12" fill="#1f2328">15.01%</text>
-<text x="290" y="485" font-size="12.5" fill="#1f2328" text-anchor="end">17. Qwen/Qwen3-ASR-1.7B</text>
-<rect x="300" y="472" width="213.6" height="16" rx="2" fill="#3b6fd4"/>
-<text x="519.6" y="485" font-size="12" fill="#1f2328">15.26%</text>
-<text x="290" y="511" font-size="12.5" fill="#1f2328" text-anchor="end">18. openai/whisper-large-v3</text>
-<rect x="300" y="498" width="218.7" height="16" rx="2" fill="#3b6fd4"/>
-<text x="524.7" y="511" font-size="12" fill="#1f2328">15.62%</text>
-<text x="290" y="537" font-size="12.5" fill="#1f2328" text-anchor="end">19. inworld/inworld-stt-1 (Inworld)</text>
-<rect x="300" y="524" width="262.1" height="16" rx="2" fill="#3b6fd4"/>
-<text x="568.1" y="537" font-size="12" fill="#1f2328">18.72%</text>
-<text x="290" y="563" font-size="12.5" fill="#1f2328" text-anchor="end">20. Qwen/Qwen3-ASR-0.6B</text>
-<rect x="300" y="550" width="290.2" height="16" rx="2" fill="#3b6fd4"/>
-<text x="596.2" y="563" font-size="12" fill="#1f2328">20.73%</text>
-<text x="290" y="589" font-size="12.5" fill="#1f2328" text-anchor="end">21. nova-3 (Deepgram)</text>
-<rect x="300" y="576" width="358.8" height="16" rx="2" fill="#3b6fd4"/>
-<text x="664.8" y="589" font-size="12" fill="#1f2328">25.63%</text>
+<line x1="320.0" y1="52" x2="320.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="320.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">0%</text>
+<line x1="390.0" y1="52" x2="390.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="390.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">5%</text>
+<line x1="460.0" y1="52" x2="460.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="460.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">10%</text>
+<line x1="530.0" y1="52" x2="530.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="530.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">15%</text>
+<line x1="600.0" y1="52" x2="600.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="600.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">20%</text>
+<line x1="670.0" y1="52" x2="670.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="670.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">25%</text>
+<line x1="740.0" y1="52" x2="740.0" y2="602" stroke="#d1d9e0" stroke-width="1"/>
+<text x="740.0" y="620" font-size="11" fill="#59636e" text-anchor="middle">30%</text>
+<text x="310" y="69" font-size="12.5" fill="#1f2328" text-anchor="end">1. ElevenLabs Scribe v2</text>
+<rect x="320" y="56" width="67.1" height="16" rx="2" fill="#3b6fd4"/>
+<text x="393.1" y="69" font-size="12" fill="#1f2328">4.79%</text>
+<text x="310" y="95" font-size="12.5" fill="#1f2328" text-anchor="end">2. Revolab Aisyah 1.0 Pro</text>
+<rect x="320" y="82" width="68.5" height="16" rx="2" fill="#3b6fd4"/>
+<text x="394.5" y="95" font-size="12" fill="#1f2328">4.89%</text>
+<text x="310" y="121" font-size="12.5" fill="#1f2328" text-anchor="end">3. ElevenLabs Scribe v3</text>
+<rect x="320" y="108" width="69.9" height="16" rx="2" fill="#3b6fd4"/>
+<text x="395.9" y="121" font-size="12" fill="#1f2328">4.99%</text>
+<text x="310" y="147" font-size="12.5" fill="#1f2328" text-anchor="end">4. Google Gemini 2.5 Pro</text>
+<rect x="320" y="134" width="74.2" height="16" rx="2" fill="#3b6fd4"/>
+<text x="400.2" y="147" font-size="12" fill="#1f2328">5.30%</text>
+<text x="310" y="173" font-size="12.5" fill="#1f2328" text-anchor="end">5. ElevenLabs Scribe v3 Live (streaming)</text>
+<rect x="320" y="160" width="74.6" height="16" rx="2" fill="#3b6fd4"/>
+<text x="400.6" y="173" font-size="12" fill="#1f2328">5.33%</text>
+<text x="310" y="199" font-size="12.5" fill="#1f2328" text-anchor="end">6. Google Gemini 3.8 Flash</text>
+<rect x="320" y="186" width="86.1" height="16" rx="2" fill="#3b6fd4"/>
+<text x="412.1" y="199" font-size="12" fill="#1f2328">6.15%</text>
+<text x="310" y="225" font-size="12.5" fill="#1f2328" text-anchor="end">7. Google Gemini 3.5 Transcribe</text>
+<rect x="320" y="212" width="94.2" height="16" rx="2" fill="#3b6fd4"/>
+<text x="420.2" y="225" font-size="12" fill="#1f2328">6.73%</text>
+<text x="310" y="251" font-size="12.5" fill="#1f2328" text-anchor="end">8. Alibaba Qwen Audio 3.0 ASR Flash</text>
+<rect x="320" y="238" width="101.1" height="16" rx="2" fill="#3b6fd4"/>
+<text x="427.1" y="251" font-size="12" fill="#1f2328">7.22%</text>
+<text x="310" y="277" font-size="12.5" fill="#1f2328" text-anchor="end">9. YTL ILMU ASR v4.2</text>
+<rect x="320" y="264" width="108.9" height="16" rx="2" fill="#3b6fd4"/>
+<text x="434.9" y="277" font-size="12" fill="#1f2328">7.78%</text>
+<text x="310" y="303" font-size="12.5" fill="#1f2328" text-anchor="end">10. Revolab Aisyah 1.0 Flash</text>
+<rect x="320" y="290" width="111.7" height="16" rx="2" fill="#3b6fd4"/>
+<text x="437.7" y="303" font-size="12" fill="#1f2328">7.98%</text>
+<text x="310" y="329" font-size="12.5" fill="#1f2328" text-anchor="end">11. Google Gemini 2.5 Flash</text>
+<rect x="320" y="316" width="126.7" height="16" rx="2" fill="#3b6fd4"/>
+<text x="452.7" y="329" font-size="12" fill="#1f2328">9.05%</text>
+<text x="310" y="355" font-size="12.5" fill="#1f2328" text-anchor="end">12. ElevenLabs Scribe v2 Realtime (streaming)</text>
+<rect x="320" y="342" width="150.6" height="16" rx="2" fill="#3b6fd4"/>
+<text x="476.6" y="355" font-size="12" fill="#1f2328">10.76%</text>
+<text x="310" y="381" font-size="12.5" fill="#1f2328" text-anchor="end">13. Fish Audio Transcribe 1 Pro</text>
+<rect x="320" y="368" width="194.6" height="16" rx="2" fill="#3b6fd4"/>
+<text x="520.6" y="381" font-size="12" fill="#1f2328">13.90%</text>
+<text x="310" y="407" font-size="12.5" fill="#1f2328" text-anchor="end">14. AssemblyAI Universal-2</text>
+<rect x="320" y="394" width="208.0" height="16" rx="2" fill="#3b6fd4"/>
+<text x="534.0" y="407" font-size="12" fill="#1f2328">14.86%</text>
+<text x="310" y="433" font-size="12.5" fill="#1f2328" text-anchor="end">15. AssemblyAI Universal 3.5 Pro</text>
+<rect x="320" y="420" width="208.3" height="16" rx="2" fill="#3b6fd4"/>
+<text x="534.3" y="433" font-size="12" fill="#1f2328">14.88%</text>
+<text x="310" y="459" font-size="12.5" fill="#1f2328" text-anchor="end">16. Google Gemini 3.6 Flash</text>
+<rect x="320" y="446" width="210.1" height="16" rx="2" fill="#3b6fd4"/>
+<text x="536.1" y="459" font-size="12" fill="#1f2328">15.01%</text>
+<text x="310" y="485" font-size="12.5" fill="#1f2328" text-anchor="end">17. Alibaba Qwen3-ASR 1.7B</text>
+<rect x="320" y="472" width="213.6" height="16" rx="2" fill="#3b6fd4"/>
+<text x="539.6" y="485" font-size="12" fill="#1f2328">15.26%</text>
+<text x="310" y="511" font-size="12.5" fill="#1f2328" text-anchor="end">18. OpenAI Whisper large-v3</text>
+<rect x="320" y="498" width="218.7" height="16" rx="2" fill="#3b6fd4"/>
+<text x="544.7" y="511" font-size="12" fill="#1f2328">15.62%</text>
+<text x="310" y="537" font-size="12.5" fill="#1f2328" text-anchor="end">19. Inworld STT-1</text>
+<rect x="320" y="524" width="262.1" height="16" rx="2" fill="#3b6fd4"/>
+<text x="588.1" y="537" font-size="12" fill="#1f2328">18.72%</text>
+<text x="310" y="563" font-size="12.5" fill="#1f2328" text-anchor="end">20. Alibaba Qwen3-ASR 0.6B</text>
+<rect x="320" y="550" width="290.2" height="16" rx="2" fill="#3b6fd4"/>
+<text x="616.2" y="563" font-size="12" fill="#1f2328">20.73%</text>
+<text x="310" y="589" font-size="12.5" fill="#1f2328" text-anchor="end">21. Deepgram Nova-3</text>
+<rect x="320" y="576" width="358.8" height="16" rx="2" fill="#3b6fd4"/>
+<text x="684.8" y="589" font-size="12" fill="#1f2328">25.63%</text>
 </svg>
