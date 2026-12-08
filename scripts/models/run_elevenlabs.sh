@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Benchmark: ElevenLabs scribe_v2
+# Benchmark: ElevenLabs scribe_v2 (MODEL_ID=scribe_v3 for v3)
 # Requires: ELEVENLABS_API_KEY in .env + pip install -r requirements/elevenlabs.txt
 # Usage: bash scripts/models/run_elevenlabs.sh [max_samples] [public|private]
 set -euo pipefail
@@ -26,7 +26,7 @@ fi
 
 python run_eval.py \
     --model-type elevenlabs \
-    --model-id scribe_v2 \
+    --model-id "${MODEL_ID:-scribe_v2}" \
     --dataset "${DATASET}" \
     --splits train \
     --text-column text \
