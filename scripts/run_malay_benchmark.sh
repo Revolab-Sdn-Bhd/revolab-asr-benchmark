@@ -95,6 +95,7 @@ run_model "qwen-audio-3.0-asr-flash" DASHSCOPE_API_KEY  models/run_qwen_audio.sh
 run_model "Qwen3-ASR-1.7B"           -                  models/run_qwen3_1.7b.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "Qwen3-ASR-0.6B"           -                  models/run_qwen3_0.6b.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "whisper-large-v3"         -                  models/run_whisper_large_v3.sh            "${MAX_SAMPLES}" "${BENCHMARK}"
+run_model "scicom-tiny-malaysian-stt-transducer" -     models/run_scicom_transducer.sh           "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "polyglot-lion-1.7b-v1.5"  -                  models/run_polyglot_asr.sh                "${MAX_SAMPLES}" "${BENCHMARK}"
 
 echo ""
