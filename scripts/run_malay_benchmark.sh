@@ -76,6 +76,7 @@ run_model "aisyah-1.0-pro"           REVOLAB_API_KEY    models/run_revolab_aisya
 run_model "gemini-2.5-flash"         GEMINI_API_KEY     models/run_gemini.sh     gemini-2.5-flash "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "gemini-2.5-pro"           GEMINI_API_KEY     models/run_gemini.sh     gemini-2.5-pro   "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "gemini-3.6-flash"         GEMINI_API_KEY     models/run_gemini.sh     gemini-3.6-flash "${MAX_SAMPLES}" "${BENCHMARK}"
+run_model "gemini-3.8-flash"         GEMINI_API_KEY     models/run_gemini.sh     gemini-3.8-flash "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "gemini-3.5-transcribe"    GEMINI_API_KEY     models/run_gemini_transcribe.sh gemini-3.5-transcribe "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "scribe_v2"                ELEVENLABS_API_KEY models/run_elevenlabs.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 MODEL_ID=scribe_v3 run_model "scribe_v3" ELEVENLABS_API_KEY models/run_elevenlabs.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
