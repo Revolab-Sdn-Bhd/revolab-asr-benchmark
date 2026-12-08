@@ -16,22 +16,23 @@ Dataset: [`Revolab/ASR-Benchmark-Public`](https://huggingface.co/datasets/Revola
 |---:|---|---:|---:|---:|
 | 1 | `scribe_v2` (ElevenLabs) | **4.79%** | 2.00% | 7.3 |
 | 2 | `aisyah-1.0-pro` (Revolab) | 4.89% | **1.97%** | 15.7 |
-| 3 | `gemini-2.5-pro` | 5.30% | 2.43% | 1.1 |
-| 4 | `gemini-3.5-transcribe` | 6.73% | 3.42% | 4.8 |
-| 5 | `qwen-audio-3.0-asr-flash` | 7.22% | 3.15% | 13.0 |
-| 6 | `ilmu-asr-v4.2` | 7.78% | 3.15% | 12.1 |
-| 7 | `aisyah-1.0-flash` (Revolab) | 7.98% | 3.91% | **45.6** |
-| 8 | `gemini-2.5-flash` | 9.05% | 4.66% | 1.4 |
-| 9 | `scribe_v2_realtime` (ElevenLabs, streaming) | 10.76% | 5.07% | 0.9 |
-| 10 | `transcribe-1-pro` (Fish Audio) | 13.90% | 6.35% | 23.4 |
-| 11 | `universal-2` (AssemblyAI) | 14.86% | 8.91% | 1.8 |
-| 12 | `universal-3-5-pro` (AssemblyAI) | 14.88% | 8.92% | 1.9 |
-| 13 | `gemini-3.6-flash` | 15.01% | 9.31% | 1.0 |
-| 14 | `Qwen/Qwen3-ASR-1.7B` | 15.26% | 7.28% | 21.0 |
-| 15 | `openai/whisper-large-v3` | 15.62% | 10.18% | 3.2 |
-| 16 | `inworld/inworld-stt-1` (Inworld) | 18.72% | 9.88% | 13.3 |
-| 17 | `Qwen/Qwen3-ASR-0.6B` | 20.73% | 8.82% | 12.8 |
-| 18 | `nova-3` (Deepgram) | 25.63% | 15.35% | 18.0 |
+| 3 | `scribe_v3` (ElevenLabs) | 4.99% | 3.44% | 7.3 |
+| 4 | `gemini-2.5-pro` | 5.30% | 2.43% | 1.1 |
+| 5 | `gemini-3.5-transcribe` | 6.73% | 3.42% | 4.8 |
+| 6 | `qwen-audio-3.0-asr-flash` | 7.22% | 3.15% | 13.0 |
+| 7 | `ilmu-asr-v4.2` | 7.78% | 3.15% | 12.1 |
+| 8 | `aisyah-1.0-flash` (Revolab) | 7.98% | 3.91% | **45.6** |
+| 9 | `gemini-2.5-flash` | 9.05% | 4.66% | 1.4 |
+| 10 | `scribe_v2_realtime` (ElevenLabs, streaming) | 10.76% | 5.07% | 0.9 |
+| 11 | `transcribe-1-pro` (Fish Audio) | 13.90% | 6.35% | 23.4 |
+| 12 | `universal-2` (AssemblyAI) | 14.86% | 8.91% | 1.8 |
+| 13 | `universal-3-5-pro` (AssemblyAI) | 14.88% | 8.92% | 1.9 |
+| 14 | `gemini-3.6-flash` | 15.01% | 9.31% | 1.0 |
+| 15 | `Qwen/Qwen3-ASR-1.7B` | 15.26% | 7.28% | 21.0 |
+| 16 | `openai/whisper-large-v3` | 15.62% | 10.18% | 3.2 |
+| 17 | `inworld/inworld-stt-1` (Inworld) | 18.72% | 9.88% | 13.3 |
+| 18 | `Qwen/Qwen3-ASR-0.6B` | 20.73% | 8.82% | 12.8 |
+| 19 | `nova-3` (Deepgram) | 25.63% | 15.35% | 18.0 |
 
 Per-domain numbers, error breakdowns and rare-word WER come from the same command:
 
