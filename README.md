@@ -29,16 +29,17 @@ Dataset: [`Revolab/ASR-Benchmark-Public`](https://huggingface.co/datasets/Revola
 | 9 | YTL ILMU ASR v4.2 | `ilmu-asr-v4.2` | 7.78% | 3.15% | 12.1 |
 | 10 | Revolab Aisyah 1.0 Flash | `aisyah-1.0-flash` | 7.98% | 3.91% | **45.6** |
 | 11 | Google Gemini 2.5 Flash | `gemini-2.5-flash` | 9.05% | 4.66% | 1.4 |
-| 12 | ElevenLabs Scribe v2 Realtime (streaming) | `scribe_v2_realtime` | 10.76% | 5.07% | 0.9 |
-| 13 | Fish Audio Transcribe 1 Pro | `transcribe-1-pro` | 13.90% | 6.35% | 23.4 |
-| 14 | AssemblyAI Universal-2 | `universal-2` | 14.86% | 8.91% | 1.8 |
-| 15 | AssemblyAI Universal 3.5 Pro | `universal-3-5-pro` | 14.88% | 8.92% | 1.9 |
-| 16 | Google Gemini 3.6 Flash | `gemini-3.6-flash` | 15.01% | 9.31% | 1.0 |
-| 17 | Alibaba Qwen3-ASR 1.7B | `Qwen/Qwen3-ASR-1.7B` | 15.26% | 7.28% | 21.0 |
-| 18 | OpenAI Whisper large-v3 | `openai/whisper-large-v3` | 15.62% | 10.18% | 3.2 |
-| 19 | Inworld STT-1 | `inworld/inworld-stt-1` | 18.72% | 9.88% | 13.3 |
-| 20 | Alibaba Qwen3-ASR 0.6B | `Qwen/Qwen3-ASR-0.6B` | 20.73% | 8.82% | 12.8 |
-| 21 | Deepgram Nova-3 | `nova-3` | 25.63% | 15.35% | 18.0 |
+| 12 | Scicom Tiny Malaysian STT Transducer | `scicom-tiny-malaysian-stt-transducer` | 9.08% | 4.12% | 19.7 |
+| 13 | ElevenLabs Scribe v2 Realtime (streaming) | `scribe_v2_realtime` | 10.76% | 5.07% | 0.9 |
+| 14 | Fish Audio Transcribe 1 Pro | `transcribe-1-pro` | 13.90% | 6.35% | 23.4 |
+| 15 | AssemblyAI Universal-2 | `universal-2` | 14.86% | 8.91% | 1.8 |
+| 16 | AssemblyAI Universal 3.5 Pro | `universal-3-5-pro` | 14.88% | 8.92% | 1.9 |
+| 17 | Google Gemini 3.6 Flash | `gemini-3.6-flash` | 15.01% | 9.31% | 1.0 |
+| 18 | Alibaba Qwen3-ASR 1.7B | `Qwen/Qwen3-ASR-1.7B` | 15.26% | 7.28% | 21.0 |
+| 19 | OpenAI Whisper large-v3 | `openai/whisper-large-v3` | 15.62% | 10.18% | 3.2 |
+| 20 | Inworld STT-1 | `inworld/inworld-stt-1` | 18.72% | 9.88% | 13.3 |
+| 21 | Alibaba Qwen3-ASR 0.6B | `Qwen/Qwen3-ASR-0.6B` | 20.73% | 8.82% | 12.8 |
+| 22 | Deepgram Nova-3 | `nova-3` | 25.63% | 15.35% | 18.0 |
 
 ### Private held-out set
 

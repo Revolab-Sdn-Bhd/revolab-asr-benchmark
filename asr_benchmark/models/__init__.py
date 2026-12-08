@@ -12,6 +12,7 @@ from .deepgram_model import DeepgramModel
 from .assemblyai_model import AssemblyAIModel
 from .ilmu_model import IlmuModel
 from .qwen_audio_model import QwenAudioModel
+from .zipformer_model import ZipformerModel
 
 MODEL_REGISTRY: dict[str, type[BaseASRModel]] = {
     "whisper": WhisperModel,
@@ -27,6 +28,7 @@ MODEL_REGISTRY: dict[str, type[BaseASRModel]] = {
     "assemblyai": AssemblyAIModel,
     "ilmu": IlmuModel,
     "qwen-audio": QwenAudioModel,
+    "zipformer": ZipformerModel,
 }
 
 __all__ = [
@@ -44,5 +46,6 @@ __all__ = [
     "AssemblyAIModel",
     "IlmuModel",
     "QwenAudioModel",
+    "ZipformerModel",
     "MODEL_REGISTRY",
 ]

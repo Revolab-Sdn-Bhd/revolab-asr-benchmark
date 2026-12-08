@@ -1,0 +1,5 @@
+# Zipformer transducers through sherpa-onnx (CPU; no k2 / PyTorch model code needed)
+-r base.txt
+sherpa-onnx
+huggingface_hub
+resampy   # optional, better resampling for audio that isn't 16 kHz
