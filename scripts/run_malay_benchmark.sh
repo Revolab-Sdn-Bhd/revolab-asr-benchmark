@@ -80,6 +80,7 @@ run_model "gemini-3.5-transcribe"    GEMINI_API_KEY     models/run_gemini_transc
 run_model "scribe_v2"                ELEVENLABS_API_KEY models/run_elevenlabs.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 MODEL_ID=scribe_v3 run_model "scribe_v3" ELEVENLABS_API_KEY models/run_elevenlabs.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "scribe_v2_realtime"       ELEVENLABS_API_KEY models/run_elevenlabs_realtime.sh         "${MAX_SAMPLES}" "${BENCHMARK}"
+MODEL_ID=scribe_v3_live run_model "scribe_v3_live" ELEVENLABS_API_KEY models/run_elevenlabs_realtime.sh         "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "transcribe-1-pro"         FISH_API_KEY       models/run_fish_audio.sh                  "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "inworld-stt-1"            INWORLD_API_KEY    models/run_inworld.sh                     "${MAX_SAMPLES}" "${BENCHMARK}"
 run_model "nova-3"                   DEEPGRAM_API_KEY   models/run_deepgram_nova3.sh              "${MAX_SAMPLES}" "${BENCHMARK}"
